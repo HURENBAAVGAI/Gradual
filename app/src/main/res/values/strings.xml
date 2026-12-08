@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Gradual</string>
+    <string name="accessibility_service_name">Gradual Translation Overlay</string>
+    <string name="accessibility_service_description">Monitors screen content and overlays Russian translations for English UI words you\'re learning.</string>
+    <string name="accessibility_permission_title">Accessibility Permission</string>
+    <string name="accessibility_permission_summary">Enable to allow Gradual to detect UI words and show translations</string>
+    <string name="overlay_permission_title">Display Over Apps</string>
+    <string name="overlay_permission_summary">Allow Gradual to show translation labels over other apps</string>
+    <string name="day_prefix">Day </string>
+    <string name="unlocked_words">Unlocked Words</string>
+    <string name="todays_words">Today\'s Words</string>
+    <string name="learned_words">Learned Words</string>
+    <string name="enable_accessibility">Enable Accessibility Service</string>
+    <string name="enable_overlay">Enable Display Over Apps</string>
+    <string name="permission_granted">Granted</string>
+    <string name="permission_denied">Not Granted</string>
+    <string name="debug_advance_day">+1 Day (Unlock Next 5 Words)</string>
+    <string name="debug_reset_progress">Reset Progress</string>
+    <string name="no_words_yet">No words unlocked yet. Start learning!</string>
+    <string name="speak_word">Pronounce</string>
+    <string name="settings">Settings</string>
+    <string name="debug_mode">Debug Mode</string>
+</resources>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#F8F9FF</color>
+    <color name="error">#B3261E</color>
+    <color name="on_background">#1A1C1E</color>
+    <color name="on_error">#FFFFFF</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_primary_container">#001D4A</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="on_secondary_container">#1A215B</color>
+    <color name="on_surface">#1A1C1E</color>
+    <color name="on_surface_variant">#44474D</color>
+    <color name="on_tertiary">#FFFFFF</color>
+    <color name="on_tertiary_container">#00203A</color>
+    <color name="outline">#707070</color>
+    <color name="outline_variant">#C0C4CC</color>
+    <color name="primary">#3D5ABF</color>
+    <color name="primary_container">#D0DAFD</color>
+    <color name="secondary">#5C6BC0</color>
+    <color name="secondary_container">#E0E4FF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#E0E4FF</color>
+    <color name="tertiary">#006DB3</color>
+    <color name="tertiary_container">#D7E4F0</color>
+    <string name="accessibility_permission_summary">Enable to allow Gradual to detect UI words and show translations</string>
+    <string name="accessibility_permission_title">Accessibility Permission</string>
+    <string name="accessibility_service_description">Monitors screen content and overlays Russian translations for English UI words you\'re learning.</string>
+    <string name="accessibility_service_name">Gradual Translation Overlay</string>
+    <string name="app_name">Gradual</string>
+    <string name="day_prefix">Day </string>
+    <string name="debug_advance_day">+1 Day (Unlock Next 5 Words)</string>
+    <string name="debug_mode">Debug Mode</string>
+    <string name="debug_reset_progress">Reset Progress</string>
+    <string name="enable_accessibility">Enable Accessibility Service</string>
+    <string name="enable_overlay">Enable Display Over Apps</string>
+    <string name="learned_words">Learned Words</string>
+    <string name="no_words_yet">No words unlocked yet. Start learning!</string>
+    <string name="overlay_permission_summary">Allow Gradual to show translation labels over other apps</string>
+    <string name="overlay_permission_title">Display Over Apps</string>
+    <string name="permission_denied">Not Granted</string>
+    <string name="permission_granted">Granted</string>
+    <string name="settings">Settings</string>
+    <string name="speak_word">Pronounce</string>
+    <string name="todays_words">Today\'s Words</string>
+    <string name="unlocked_words">Unlocked Words</string>
+    <style name="Theme.Gradual" parent="android:Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.gradual.app-debug-53:/xml_backup_rules.xml.flat",
+        "source": "com.gradual.app-main-55:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.gradual.app-debug-53:/xml_data_extraction_rules.xml.flat",
+        "source": "com.gradual.app-main-55:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.gradual.app-debug-53:/xml_accessibility_service_config.xml.flat",
+        "source": "com.gradual.app-main-55:/xml/accessibility_service_config.xml"
+    }
+]
